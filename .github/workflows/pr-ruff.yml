@@ -28,6 +28,7 @@ jobs:
       - uses: astral-sh/setup-uv@v4
         with:
           enable-cache: true
+          python-version: "3.12"
 
       - name: Install dependencies (incl. dev)
         run: uv sync --group dev

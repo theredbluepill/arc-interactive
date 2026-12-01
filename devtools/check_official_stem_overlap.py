@@ -219,7 +219,7 @@ def main() -> int:
         "community stem (and related paths / registry rows) to avoid catalog "
         "clashes in `NORMAL` mode.",
         "",
-        "See [CONTRIBUTING.md](../CONTRIBUTING.md) (environment package layout, "
+        "See [CONTRIBUTING.md](../../CONTRIBUTING.md) (environment package layout, "
         "`metadata.json`, `GAMES.md`).",
         "",
         "**Ignored stems** (from create-arc-game `## Examples`, concrete "
